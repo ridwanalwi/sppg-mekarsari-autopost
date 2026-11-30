@@ -1,0 +1,75 @@
+name: Buat draft carousel harian
+
+on:
+  schedule:
+    - cron: "0 22 * * *"   # 05.00 WIB setiap hari
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "URL berita BGN tertentu (kosongkan = berita terbaru)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: buat-draft
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Pasang dependensi
+        run: |
+          pip install -r requirements.txt
+          python -m playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-color-emoji
+
+      - name: Ambil berita & buat carousel
+        id: draft
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          URL_BERITA: ${{ inputs.url }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::warning::Secret ANTHROPIC_API_KEY belum diisi. Draft tidak dibuat (lihat PANDUAN.md langkah 3)."
+            echo "ada_draft=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ -n "$URL_BERITA" ]; then
+            python buat_draft.py --url "$URL_BERITA"
+          else
+            python buat_draft.py
+          fi
+
+      - name: Simpan draft ke repo
+        if: steps.draft.outputs.ada_draft == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add drafts data
+          git commit -m "Draft carousel ${{ steps.draft.outputs.id_draft }}"
+          git push
+
+      - name: Buat Issue persetujuan
+        if: steps.draft.outputs.ada_draft == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create draft-ig --color F2B705 --description "Draft carousel Instagram" 2>/dev/null || true
+          gh issue create \
+            --title "$(cat "$RUNNER_TEMP/issue_title.txt")" \
+            --body-file "$RUNNER_TEMP/issue_body.md" \
+            --label draft-ig \
+            --assignee "${{ github.repository_owner }}"
