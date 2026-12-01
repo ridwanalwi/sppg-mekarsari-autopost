@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-01",
+  "status": "posting_manual",
+  "berita": {
+    "url": "https://www.bgn.go.id/news/berita/bgn-tata-ulang-distribusi-mbg-lewat-sps-3-satu-sekolah-dilayani-satu-sppg",
+    "judul": "BGN Tata Ulang Distribusi MBG Lewat SPS 3, Satu Sekolah Dilayani Satu SPPG",
+    "tanggal": "2026-11-22",
+    "gambar": "https://cdn-web.bgn.go.id/news/01M88ACPB89172GF96RDH5YJD0.png"
+  },
+  "naskah": {
+    "judul_cover": "Kini Satu Sekolah Dilayani Satu SPPG Terdekat",
+    "label_cover": "Info BGN",
+    "slides": [
+      {
+        "judul": "Apa itu SPS 3?",
+        "isi": "Badan Gizi Nasional (BGN) menerbitkan Surat Penetapan Sementara 3 (SPS 3) untuk menata ulang alokasi penerima manfaat Program Makan Bergizi Gratis (MBG) agar distribusinya lebih terarah dan efektif.",
+        "ikon": "📢"
+      },
+      {
+        "judul": "Pakai data pendidikan terbaru",
+        "isi": "SPS 3 disusun dari pembaruan data resmi penerima manfaat, baik sekolah umum maupun keagamaan, yang dirilis instansi terkait. Tujuannya agar data penerima MBG makin akurat.",
+        "ikon": "📊"
+      },
+      {
+        "judul": "Satu sekolah, satu SPPG",
+        "isi": "Perubahan pentingnya: satu sekolah hanya dilayani oleh satu SPPG yang berada di kecamatan yang sama atau berdekatan. Tidak ada lagi sekolah yang dilayani SPPG dari lokasi berjauhan.",
+        "ikon": "🏫"
+      },
+      {
+        "judul": "Makanan lebih cepat & aman",
+        "isi": "Lokasi yang berdekatan membuat distribusi makanan lebih terkoordinasi dan mengurangi kendala di lapangan. Penataan ini juga bagian dari upaya menjaga keamanan pangan dan kelancaran operasional SPPG.",
+        "ikon": "🚚"
+      },
+      {
+        "judul": "Tanggung jawab makin jelas",
+        "isi": "Dengan pembagian wilayah yang lebih terstruktur, setiap SPPG punya tanggung jawab yang jelas atas sekolah-sekolah yang dilayaninya, sehingga penyediaan makanan berjalan lebih efektif.",
+        "ikon": "🤝"
+      },
+      {
+        "judul": "Cek hasil penetapannya",
+        "isi": "Hasil SPS 3 diumumkan secara bertahap. BGN mengimbau seluruh SPPG dan satuan pendidikan mencermati hasil penetapan serta memastikan data pelayanannya sudah sesuai.",
+        "ikon": "✅"
+      }
+    ],
+    "poin_penting": "Lewat SPS 3, layanan MBG makin akurat, dekat, dan terkoordinasi untuk setiap sekolah.",
+    "caption": "Ada kabar baru soal pembagian layanan MBG di sekolah! 🏫🍱\n\nBadan Gizi Nasional (BGN) menerbitkan Surat Penetapan Sementara 3 (SPS 3) untuk menata ulang alokasi penerima manfaat Program Makan Bergizi Gratis (MBG) berdasarkan data pendidikan terbaru.\n\nSalah satu perubahan pentingnya: satu sekolah kini hanya dilayani oleh satu SPPG yang berada di kecamatan yang sama atau berdekatan. Dengan begitu, distribusi makanan lebih terkoordinasi, keamanan pangan lebih terjaga, dan tanggung jawab setiap SPPG makin jelas ✅\n\nHasil SPS 3 diumumkan bertahap. Bapak/Ibu pihak sekolah, yuk cermati hasil penetapannya!\n\nGeser untuk baca selengkapnya 👉\n\nSumber: bgn.go.id",
+    "hashtag": [
+      "#SPS3",
+      "#SatuSekolahSatuSPPG",
+      "#GiziAnakBangsa"
+    ],
+    "cover_tanpa_foto": true,
+    "dibuat_dengan": "manual",
+    "caption_lengkap": "Ada kabar baru soal pembagian layanan MBG di sekolah! 🏫🍱\n\nBadan Gizi Nasional (BGN) menerbitkan Surat Penetapan Sementara 3 (SPS 3) untuk menata ulang alokasi penerima manfaat Program Makan Bergizi Gratis (MBG) berdasarkan data pendidikan terbaru.\n\nSalah satu perubahan pentingnya: satu sekolah kini hanya dilayani oleh satu SPPG yang berada di kecamatan yang sama atau berdekatan. Dengan begitu, distribusi makanan lebih terkoordinasi, keamanan pangan lebih terjaga, dan tanggung jawab setiap SPPG makin jelas ✅\n\nHasil SPS 3 diumumkan bertahap. Bapak/Ibu pihak sekolah, yuk cermati hasil penetapannya!\n\nGeser untuk baca selengkapnya 👉\n\nSumber: bgn.go.id\n\n#SPPGMekarsari002 #MakanBergiziGratis #MBG #BadanGiziNasional #BGN #SPS3 #SatuSekolahSatuSPPG #GiziAnakBangsa"
+  },
+  "gambar": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "dibuat": "2026-12-01T09:26:16+07:00"
+}

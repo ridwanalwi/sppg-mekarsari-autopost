@@ -78,6 +78,17 @@ body {{ font-family:'Plus Jakarta Sans', sans-serif; color:{c['teks']}; backgrou
 .cover .garis {{ width:120px; height:10px; background:{c['aksen']}; border-radius:6px; margin:36px 0 28px; }}
 .cover .tgl {{ font-size:28px; color:{c['teks_redup']}; font-weight:600; margin-bottom:56px; }}
 .cover .footer {{ margin-top:0; }}
+.cover .polos-bg {{ position:absolute; inset:0; background:radial-gradient(circle at 85% 20%, #1E4A8A 0%, {c['utama']} 60%); }}
+.cover .deko {{ position:absolute; pointer-events:none; }}
+.cover .pb1 {{ width:620px; height:620px; border-radius:50%; background:rgba(96,165,250,.22); right:-180px; top:120px; }}
+.cover .pb2 {{ width:110px; height:110px; border-radius:50%; border:18px solid {c['aksen']}; right:110px; top:210px; opacity:.9; }}
+.cover .pb3 {{ width:260px; height:160px; left:70px; top:250px; opacity:.25;
+  background-image:radial-gradient({c['aksen']} 5px, transparent 6px); background-size:40px 40px; }}
+.cover .pik {{ width:170px; height:170px; border-radius:50%; background:#FFFFFF; display:flex; align-items:center; justify-content:center;
+  font-size:96px; box-shadow:0 20px 50px rgba(0,0,0,.25); }}
+.cover .pik1 {{ right:300px; top:300px; transform:rotate(-8deg); }}
+.cover .pik2 {{ right:110px; top:430px; transform:rotate(7deg); width:200px; height:200px; font-size:112px; }}
+.cover .pik3 {{ right:380px; top:520px; transform:rotate(4deg); width:140px; height:140px; font-size:78px; }}
 .cover .topbar {{ text-shadow:0 2px 12px rgba(0,0,0,.5); }}
 
 /* Slide terang & ceria (isi + penutup). Warna aksen per slide lewat variabel --a, --on, --soft */
@@ -178,9 +189,16 @@ def bangun_html(naskah: dict, berita) -> list[str]:
     tgl_teks = f"{tgl.day} {BULAN_ID[tgl.month]} {tgl.year}" if tgl else ""
     halaman = []
 
-    bg = f"background-image:url('{_e(berita.gambar)}')" if berita.gambar else ""
+    # Cover tanpa foto bila foto berita tidak ada / kurang layak (naskah: "cover_tanpa_foto": true)
+    pakai_foto = bool(berita.gambar) and not naskah.get("cover_tanpa_foto")
+    if pakai_foto:
+        latar = f"<div class='bg' style=\"background-image:url('{_e(berita.gambar)}')\"></div><div class='shade'></div>"
+    else:
+        ikon = [s.get("ikon") for s in slides if s.get("ikon")][:3] or ["🍱", "🏫", "✅"]
+        latar = ("<div class='polos-bg'></div><div class='deko pb1'></div><div class='deko pb2'></div><div class='deko pb3'></div>"
+                 + "".join(f"<div class='deko pik pik{n}'>{_e(k)}</div>" for n, k in enumerate(ikon, 1)))
     halaman.append(_halaman(
-        f"<div class='bg' style=\"{bg}\"></div><div class='shade'></div><div class='inner'>"
+        f"{latar}<div class='inner'>"
         f"{_topbar(latar_gelap=True)}"
         f"<div class='judul'><span class='pill' style='font-size:26px;margin-bottom:32px'>{_e(naskah['label_cover'].upper())}</span><br><br>{_e(naskah['judul_cover'])}</div>"
         f"<div class='garis'></div><div class='tgl'>{_e(tgl_teks)}</div>"
