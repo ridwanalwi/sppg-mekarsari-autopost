@@ -92,7 +92,8 @@ def main() -> int:
         berita = ambil_artikel(Berita(url=args.url, judul="", tanggal=None, kategori=kategori))
     else:
         dipakai = {r["url"] for r in riwayat}
-        berita = berita_terbaru(config.SUMBER_BGN, dipakai, config.MAKS_UMUR_BERITA_HARI, hari_ini)
+        kota = config.KOTA_PUSAT if getattr(config, "HANYA_BGN_PUSAT", False) else None
+        berita = berita_terbaru(config.SUMBER_BGN, dipakai, config.MAKS_UMUR_BERITA_HARI, hari_ini, kota)
 
     if berita is None:
         print("Tidak ada berita BGN baru yang belum dipakai. Tidak membuat draft hari ini.")

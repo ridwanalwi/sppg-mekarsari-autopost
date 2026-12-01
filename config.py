@@ -15,6 +15,11 @@ SUMBER_BGN = [
 # Hanya ambil berita yang terbit maksimal N hari terakhir
 MAKS_UMUR_BERITA_HARI = 14
 
+# Hanya ambil berita BGN pusat (yang terbit dari Jakarta), bukan kunjungan ke daerah.
+# Ubah ke False untuk mengambil berita dari semua daerah.
+HANYA_BGN_PUSAT = True
+KOTA_PUSAT = ["Jakarta"]
+
 # Warna tema slide (biru navy + emas, senada identitas BGN)
 WARNA = {
     "utama": "#0B2545",      # navy

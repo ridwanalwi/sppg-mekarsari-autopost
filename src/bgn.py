@@ -89,9 +89,18 @@ def ambil_artikel(b: Berita) -> Berita:
     return b
 
 
+def kota_berita(b: Berita) -> str:
+    """Kota di awal paragraf pertama (dateline), mis. 'Jakarta – Badan Gizi ...' -> 'Jakarta'."""
+    if not b.paragraf:
+        return ""
+    m = re.match(r"^\s*([^–—\-]{2,40}?)\s*[–—\-]", b.paragraf[0])
+    return m.group(1).strip() if m else ""
+
+
 def berita_terbaru(sumber: list[str], sudah_dipakai: set[str], maks_umur_hari: int,
-                   hari_ini: date | None = None) -> Berita | None:
-    """Pilih berita terbaru yang belum pernah dibuatkan draft."""
+                   hari_ini: date | None = None, kota: list[str] | None = None) -> Berita | None:
+    """Pilih berita terbaru yang belum pernah dibuatkan draft.
+    Bila `kota` diisi, hanya berita dengan dateline kota tersebut yang dipilih."""
     hari_ini = hari_ini or date.today()
     kandidat: list[Berita] = []
     for url in sumber:
@@ -108,6 +117,10 @@ def berita_terbaru(sumber: list[str], sudah_dipakai: set[str], maks_umur_hari: i
     kandidat.sort(key=lambda b: b.tanggal, reverse=True)
     for b in kandidat:
         b = ambil_artikel(b)
-        if len(b.paragraf) >= 2:
-            return b
+        if len(b.paragraf) < 2:
+            continue
+        if kota and kota_berita(b).lower() not in {k.lower() for k in kota}:
+            print(f"[lewati] bukan berita pusat ({kota_berita(b) or '?'}): {b.judul}")
+            continue
+        return b
     return None
