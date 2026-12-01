@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-01-2",
+  "status": "posting_manual",
+  "berita": {
+    "url": "https://www.bgn.go.id/news/berita/bgn-imbau-mitra-sppg-tidak-terjebak-modus-penipuan-berkedok-surat-resmi-dan-verifikasi-sppg",
+    "judul": "BGN Imbau Mitra SPPG Tidak Terjebak Modus Penipuan Berkedok Surat Resmi dan Verifikasi SPPG",
+    "tanggal": "2026-11-17",
+    "gambar": "https://cdn-web.bgn.go.id/news/01M7Q051A57K72N4Y0FQEG05HA.png"
+  },
+  "naskah": {
+    "judul_cover": "Awas Penipuan Mengatasnamakan BGN! Kenali Modusnya",
+    "label_cover": "Waspada",
+    "slides": [
+      {
+        "judul": "Ada email palsu atas nama BGN",
+        "isi": "Badan Gizi Nasional (BGN) mengimbau mitra dan calon mitra SPPG waspada terhadap penipuan lewat surat elektronik atau email palsu yang mengatasnamakan BGN.",
+        "ikon": "⚠️"
+      },
+      {
+        "judul": "Begini modusnya",
+        "isi": "Pelaku mengabarkan dapur sedang diverifikasi dan akan segera dibuka, lalu meminta uang administrasi atau mewajibkan pembelian peralatan dapur seperti ompreng melalui pihak mereka.",
+        "ikon": "🎭"
+      },
+      {
+        "judul": "Surat tampak resmi",
+        "isi": "Dokumen palsu dibuat mirip surat resmi BGN, lengkap dengan kop surat dan barcode tanda tangan pejabat. Setelah uang ditransfer, barang tidak pernah dikirim.",
+        "ikon": "📄"
+      },
+      {
+        "judul": "Kerugian hingga ratusan juta",
+        "isi": "Akibat modus ini, sejumlah mitra dilaporkan mengalami kerugian mulai dari puluhan juta hingga ratusan juta rupiah.",
+        "ikon": "💸"
+      },
+      {
+        "judul": "BGN tidak memungut biaya",
+        "isi": "Seluruh proses pelayanan dan administrasi BGN bebas biaya. BGN tidak pernah meminta atau menerima imbalan dalam bentuk apa pun untuk proses verifikasi maupun pembukaan dapur SPPG.",
+        "ikon": "🚫"
+      },
+      {
+        "judul": "Cek alamat email pengirim",
+        "isi": "Email resmi BGN hanya memakai domain @bgn.go.id. Jangan terburu-buru transfer atau membeli barang. Pastikan kebenaran informasi lewat saluran komunikasi resmi BGN.",
+        "ikon": "📧"
+      }
+    ],
+    "poin_penting": "Layanan BGN gratis. Ada yang minta uang atas nama BGN? Itu penipuan!",
+    "caption": "⚠️ WASPADA PENIPUAN MENGATASNAMAKAN BGN ⚠️\n\nBadan Gizi Nasional (BGN) mengingatkan mitra dan calon mitra SPPG agar berhati-hati terhadap email dan surat palsu yang mengatasnamakan BGN.\n\nModusnya: pelaku mengabarkan dapur sedang diverifikasi dan akan segera dibuka, lalu meminta uang administrasi atau mewajibkan pembelian peralatan dapur lewat pihak mereka. Suratnya dibuat mirip resmi, lengkap dengan kop dan barcode tanda tangan pejabat.\n\nIngat:\n✅ Seluruh layanan dan administrasi BGN BEBAS BIAYA\n✅ Email resmi BGN hanya berakhiran @bgn.go.id\n✅ Jangan buru-buru transfer, cek dulu lewat saluran resmi BGN\n\nBantu sebarkan info ini agar tidak ada lagi yang jadi korban 🙏\n\nSumber: bgn.go.id",
+    "hashtag": [
+      "#WaspadaPenipuan",
+      "#CekDuluSebelumTransfer",
+      "#InfoResmiBGN"
+    ],
+    "cover_tanpa_foto": true,
+    "dibuat_dengan": "manual",
+    "caption_lengkap": "⚠️ WASPADA PENIPUAN MENGATASNAMAKAN BGN ⚠️\n\nBadan Gizi Nasional (BGN) mengingatkan mitra dan calon mitra SPPG agar berhati-hati terhadap email dan surat palsu yang mengatasnamakan BGN.\n\nModusnya: pelaku mengabarkan dapur sedang diverifikasi dan akan segera dibuka, lalu meminta uang administrasi atau mewajibkan pembelian peralatan dapur lewat pihak mereka. Suratnya dibuat mirip resmi, lengkap dengan kop dan barcode tanda tangan pejabat.\n\nIngat:\n✅ Seluruh layanan dan administrasi BGN BEBAS BIAYA\n✅ Email resmi BGN hanya berakhiran @bgn.go.id\n✅ Jangan buru-buru transfer, cek dulu lewat saluran resmi BGN\n\nBantu sebarkan info ini agar tidak ada lagi yang jadi korban 🙏\n\nSumber: bgn.go.id\n\n#SPPGMekarsari002 #MakanBergiziGratis #MBG #BadanGiziNasional #BGN #WaspadaPenipuan #CekDuluSebelumTransfer #InfoResmiBGN"
+  },
+  "gambar": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "dibuat": "2026-12-01T09:34:22+07:00"
+}

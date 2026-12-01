@@ -102,7 +102,7 @@ body {{ font-family:'Plus Jakarta Sans', sans-serif; color:{c['teks']}; backgrou
   background-image:radial-gradient(var(--a) 5px, transparent 6px); background-size:40px 40px; }}
 .ceria .s1 {{ right:96px; bottom:380px; font-size:56px; color:var(--a); transform:rotate(14deg); }}
 .ceria .s2 {{ left:470px; top:200px; font-size:34px; color:{c['aksen']}; }}
-.ceria .s3 {{ right:300px; top:420px; font-size:28px; color:var(--a); opacity:.8; }}
+.ceria .s3 {{ right:380px; bottom:250px; font-size:28px; color:var(--a); opacity:.8; }}
 .ceria .nama {{ color:{c['utama']}; }}
 .ceria .footer {{ color:#6B7A90; font-weight:600; align-items:center; }}
 .ceria .geser {{ color:var(--a-gelap); }}
