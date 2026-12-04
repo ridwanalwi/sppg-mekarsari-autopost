@@ -9,7 +9,7 @@ import argparse
 import json
 import os
 import sys
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import config
@@ -87,7 +87,13 @@ def main() -> int:
     riwayat = baca_riwayat()
     hari_ini = datetime.now(WIB).date()
 
-    if args.url:
+    naskah_manual = json.loads(Path(args.naskah).read_text(encoding="utf-8")) if args.naskah else None
+    info = (naskah_manual or {}).get("berita")
+    if info:
+        # Sumber di luar bgn.go.id (mis. reel Instagram BGN): judul & tanggal diambil dari file naskah
+        berita = Berita(url=args.url, judul=info["judul"], tanggal=date.fromisoformat(info["tanggal"]),
+                        kategori="lainnya", gambar=info.get("gambar"))
+    elif args.url:
         kategori = args.url.rstrip("/").split("/")[-2]
         berita = ambil_artikel(Berita(url=args.url, judul="", tanggal=None, kategori=kategori))
     else:
@@ -101,9 +107,8 @@ def main() -> int:
         return 0
 
     print(f"Berita dipilih: {berita.judul}\n{berita.url}")
-    if args.naskah:
-        naskah = json.loads(Path(args.naskah).read_text(encoding="utf-8"))
-        naskah = susun_naskah(berita, naskah_jadi=naskah)
+    if naskah_manual:
+        naskah = susun_naskah(berita, naskah_jadi=naskah_manual)
     else:
         naskah = susun_naskah(berita)
 

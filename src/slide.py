@@ -173,8 +173,8 @@ def _topbar(latar_gelap: bool) -> str:
     return f"<div class='topbar'>{kiri}<span class='nama'>{_e(config.NAMA_AKUN)}</span></div>"
 
 
-def _sumber(tambahan: str = "") -> str:
-    return f"<span>Sumber: bgn.go.id{tambahan}</span>"
+def _sumber(sumber: str, tambahan: str = "") -> str:
+    return f"<span>Sumber: {_e(sumber)}{tambahan}</span>"
 
 
 def _kanan_bawah(no: int, total: int, geser: bool = True) -> str:
@@ -185,6 +185,7 @@ def _kanan_bawah(no: int, total: int, geser: bool = True) -> str:
 def bangun_html(naskah: dict, berita) -> list[str]:
     slides = naskah["slides"]
     total = len(slides) + 2
+    sumber = naskah.get("sumber") or "bgn.go.id"
     tgl = berita.tanggal
     tgl_teks = f"{tgl.day} {BULAN_ID[tgl.month]} {tgl.year}" if tgl else ""
     halaman = []
@@ -202,7 +203,7 @@ def bangun_html(naskah: dict, berita) -> list[str]:
         f"{_topbar(latar_gelap=True)}"
         f"<div class='judul'><span class='pill' style='font-size:26px;margin-bottom:32px'>{_e(naskah['label_cover'].upper())}</span><br><br>{_e(naskah['judul_cover'])}</div>"
         f"<div class='garis'></div><div class='tgl'>{_e(tgl_teks)}</div>"
-        f"<div class='footer'>{_sumber()}{_kanan_bawah(1, total)}</div></div>",
+        f"<div class='footer'>{_sumber(sumber)}{_kanan_bawah(1, total)}</div></div>",
         "cover",
     ))
 
@@ -213,7 +214,7 @@ def bangun_html(naskah: dict, berita) -> list[str]:
             f"<div class='kepala'><div class='badge'>{i}</div><div class='ikon'>{_e(ikon)}</div></div>"
             f"<div class='judul'><span>{_e(s['judul'])}</span></div>"
             f"<div class='kartu'><div class='teks'>{_e(s['isi'])}</div></div>"
-            f"<div class='footer'>{_sumber()}<span>{_titik(i + 1, total)}<span class='geser'>Geser →</span></span></div>",
+            f"<div class='footer'>{_sumber(sumber)}<span>{_titik(i + 1, total)}<span class='geser'>Geser →</span></span></div>",
             "ceria isi", _gaya_palet(i - 1),
         ))
 
@@ -222,7 +223,7 @@ def bangun_html(naskah: dict, berita) -> list[str]:
         f"{DEKO}{_topbar(latar_gelap=False)}"
         f"<div class='label'>POIN PENTING</div><div class='poin'>{_e(naskah['poin_penting'])}</div>"
         f"<div class='ajak'><span class='em'>🥗</span><span>Ikuti {ajak} untuk info terbaru Program Makan Bergizi Gratis setiap hari. Bagikan ke keluarga &amp; teman!</span></div>"
-        f"<div class='footer'>{_sumber(' · ' + _e(tgl_teks))}{_titik(total, total)}</div>",
+        f"<div class='footer'>{_sumber(sumber, ' · ' + _e(tgl_teks))}{_titik(total, total)}</div>",
         "ceria tutup", _gaya_palet(0),
     ))
     return halaman
