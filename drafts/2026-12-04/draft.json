@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-04",
+  "status": "posting_manual",
+  "berita": {
+    "url": "https://www.bgn.go.id/news/siaran-pers/sinergi-bgn-dan-dinas-ketahanan-pangan-jateng-perkuat-edukasi-stop-boros-pangan-dalam-program-mbg",
+    "judul": "Sinergi BGN dan Dinas Ketahanan Pangan Jateng, Perkuat Edukasi Stop Boros Pangan dalam Program MBG",
+    "tanggal": "2026-11-27",
+    "gambar": "https://cdn-web.bgn.go.id/news/01M8DEASDDT9MWXAYABSJ1W9JF.png"
+  },
+  "naskah": {
+    "judul_cover": "3 Kebiasaan Baik Saat Makan MBG, Stop Boros Pangan!",
+    "label_cover": "Edukasi",
+    "cover_tanpa_foto": true,
+    "slides": [
+      {
+        "judul": "Ambil sesuai kebutuhan",
+        "isi": "Ambil makanan secukupnya, sesuai kebutuhan tubuh. Kebiasaan sederhana ini membantu mencegah makanan tersisa di piring.",
+        "ikon": "🍱"
+      },
+      {
+        "judul": "Habiskan yang sudah diambil",
+        "isi": "Makanan yang sudah ada di piring, yuk dihabiskan! Dengan begitu kita belajar menghargai pangan dan ikut mengurangi pemborosan makanan.",
+        "ikon": "😋"
+      },
+      {
+        "judul": "Kenali manfaat makananmu",
+        "isi": "Setiap komponen pangan yang kita makan punya manfaat. Ayah, Bunda, dan guru bisa mengajak anak mengenalnya satu per satu saat makan bersama.",
+        "ikon": "🥦"
+      },
+      {
+        "judul": "Kenapa ini penting?",
+        "isi": "Program Makan Bergizi Gratis bukan sekadar memastikan makanan sampai. Makanannya juga perlu dikonsumsi dengan baik, sesuai kebutuhan, dan tidak terbuang sia-sia.",
+        "ikon": "💡"
+      },
+      {
+        "judul": "Kenalan dengan B2SA",
+        "isi": "B2SA adalah pola konsumsi pangan yang Beragam, Bergizi, Seimbang, dan Aman. Pola makan inilah yang didorong BGN untuk penerima manfaat MBG.",
+        "ikon": "🥗"
+      },
+      {
+        "judul": "Dapur SPPG juga ikut berperan",
+        "isi": "Mencegah sisa pangan dimulai sejak merencanakan menu, mengatur jumlah produksi dan porsi, hingga mendata sisa makanan sebagai bahan evaluasi menu.",
+        "ikon": "👨‍🍳"
+      }
+    ],
+    "poin_penting": "Ambil secukupnya, habiskan makanannya, kenali manfaatnya!",
+    "caption": "Siapa yang hari ini makanannya habis tak bersisa? 🙋‍♀️🍱\n\nYuk, biasakan 3 hal baik saat menyantap Makan Bergizi Gratis (MBG):\n1️⃣ Ambil makanan sesuai kebutuhan\n2️⃣ Habiskan makanan yang sudah diambil\n3️⃣ Kenali manfaat setiap makanan yang kita santap\n\nBadan Gizi Nasional (BGN) terus mendorong edukasi Stop Boros Pangan dan pola makan B2SA: Beragam, Bergizi, Seimbang, dan Aman 🥗\n\nAyah Bunda, makanan apa yang paling sering dihabiskan si kecil? Ceritakan di kolom komentar ya 👇\n\nSumber: bgn.go.id",
+    "hashtag": [
+      "#StopBorosPangan",
+      "#B2SA",
+      "#EdukasiGizi"
+    ],
+    "dibuat_dengan": "manual",
+    "caption_lengkap": "Siapa yang hari ini makanannya habis tak bersisa? 🙋‍♀️🍱\n\nYuk, biasakan 3 hal baik saat menyantap Makan Bergizi Gratis (MBG):\n1️⃣ Ambil makanan sesuai kebutuhan\n2️⃣ Habiskan makanan yang sudah diambil\n3️⃣ Kenali manfaat setiap makanan yang kita santap\n\nBadan Gizi Nasional (BGN) terus mendorong edukasi Stop Boros Pangan dan pola makan B2SA: Beragam, Bergizi, Seimbang, dan Aman 🥗\n\nAyah Bunda, makanan apa yang paling sering dihabiskan si kecil? Ceritakan di kolom komentar ya 👇\n\nSumber: bgn.go.id\n\n#SPPGMekarsari002 #MakanBergiziGratis #MBG #BadanGiziNasional #BGN #StopBorosPangan #B2SA #EdukasiGizi"
+  },
+  "gambar": [
+    "slide_01.jpg",
+    "slide_02.jpg",
+    "slide_03.jpg",
+    "slide_04.jpg",
+    "slide_05.jpg",
+    "slide_06.jpg",
+    "slide_07.jpg",
+    "slide_08.jpg"
+  ],
+  "dibuat": "2026-12-04T09:11:50+07:00"
+}
