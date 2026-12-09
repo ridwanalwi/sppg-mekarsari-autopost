@@ -86,6 +86,7 @@ body {{ font-family:'Plus Jakarta Sans', sans-serif; color:{c['teks']}; backgrou
   background-image:radial-gradient({c['aksen']} 5px, transparent 6px); background-size:40px 40px; }}
 .cover .pik {{ width:170px; height:170px; border-radius:50%; background:#FFFFFF; display:flex; align-items:center; justify-content:center;
   font-size:96px; box-shadow:0 20px 50px rgba(0,0,0,.25); }}
+.cover .ilus {{ right:20px; top:150px; width:700px; height:auto; }}
 .cover .pik1 {{ right:300px; top:300px; transform:rotate(-8deg); }}
 .cover .pik2 {{ right:110px; top:430px; transform:rotate(7deg); width:200px; height:200px; font-size:112px; }}
 .cover .pik3 {{ right:380px; top:520px; transform:rotate(4deg); width:140px; height:140px; font-size:78px; }}
@@ -192,7 +193,12 @@ def bangun_html(naskah: dict, berita) -> list[str]:
 
     # Cover tanpa foto bila foto berita tidak ada / kurang layak (naskah: "cover_tanpa_foto": true)
     pakai_foto = bool(berita.gambar) and not naskah.get("cover_tanpa_foto")
-    if pakai_foto:
+    ilus = naskah.get("cover_ilustrasi")
+    if ilus and (ROOT / ilus).exists():
+        data = base64.b64encode((ROOT / ilus).read_bytes()).decode()
+        latar = ("<div class='polos-bg'></div><div class='deko pb1'></div><div class='deko pb3'></div>"
+                 f"<img class='deko ilus' src='data:image/svg+xml;base64,{data}'>")
+    elif pakai_foto:
         latar = f"<div class='bg' style=\"background-image:url('{_e(berita.gambar)}')\"></div><div class='shade'></div>"
     else:
         ikon = [s.get("ikon") for s in slides if s.get("ikon")][:3] or ["🍱", "🏫", "✅"]
