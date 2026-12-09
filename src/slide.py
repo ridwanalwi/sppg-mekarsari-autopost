@@ -223,7 +223,7 @@ def bangun_html(naskah: dict, berita) -> list[str]:
         f"{DEKO}{_topbar(latar_gelap=False)}"
         f"<div class='label'>POIN PENTING</div><div class='poin'>{_e(naskah['poin_penting'])}</div>"
         f"<div class='ajak'><span class='em'>🥗</span><span>Ikuti {ajak} untuk info terbaru Program Makan Bergizi Gratis setiap hari. Bagikan ke keluarga &amp; teman!</span></div>"
-        f"<div class='footer'>{_sumber(sumber, ' · ' + _e(tgl_teks))}{_titik(total, total)}</div>",
+        f"<div class='footer'>{_sumber(sumber, (' · ' + _e(tgl_teks)) if len(sumber) <= 20 else '')}{_titik(total, total)}</div>",
         "ceria tutup", _gaya_palet(0),
     ))
     return halaman
